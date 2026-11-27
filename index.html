@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;700&display=swap">
+<link rel="icon" href="logo.png">
+<title>Нейроштат 1.0 — собери штат ИИ-сотрудников в Claude | Рита Баторова</title>
+<meta name="description" content="Курс Риты Баторовой: собери себе ИИ-сотрудников в Claude без программирования. Они отвечают клиентам, делают контент и ведут учеников.">
+<meta property="og:title" content="Нейроштат 1.0 — штат ИИ-сотрудников в Claude">
+<meta property="og:description" content="9 модулей, без программирования. Старт 18 января 2027.">
+<meta property="og:image" content="logo.png">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#FFFFFF;font-family:Manrope,system-ui,sans-serif;color:#0D2A4A;line-height:1.55}
+img{max-width:100%}
+a{color:#0F6CB8}a:hover{color:#0A4F88}
+.page{overflow:hidden}
+.wrap{max-width:1200px;margin:0 auto}
+h1,h2,.uf{font-family:Unbounded,sans-serif;font-weight:700}
+h1{margin:0;font-size:clamp(34px,5vw,62px);line-height:1.1;letter-spacing:-0.02em}
+h2{margin:0;font-size:clamp(28px,3.4vw,44px);line-height:1.15}
+h3{margin:0}
+p{margin:0}
+.mark{background:linear-gradient(transparent 58%,#B8F03A 58%)}
+.muted{color:#3D5876}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:#B8F03A;color:#0D2A4A;text-decoration:none;font-weight:700;font-size:18px;padding:18px 34px;border-radius:999px;min-height:44px;box-sizing:border-box;box-shadow:0 10px 30px rgba(140,200,40,0.35);text-align:center}
+.btn:hover{color:#0D2A4A;filter:brightness(1.04)}
+.btn-ghost{background:#FFFFFF;border:2px solid #0D2A4A;box-shadow:none}
+.btn-dark{background:#0D2A4A;color:#FFFFFF;box-shadow:0 10px 30px rgba(13,42,74,0.3)}
+.btn-dark:hover{color:#FFFFFF}
+.pill{display:inline-block;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px}
+.orb{position:absolute;border-radius:50%;pointer-events:none}
+.grid{display:grid;gap:16px}
+.num{flex:none;width:40px;height:40px;border-radius:50%;font-family:Unbounded,sans-serif;font-weight:700;display:flex;align-items:center;justify-content:center}
+.card{background:#FFFFFF;border-radius:22px;padding:20px}
+section{position:relative}
+/* шапка */
+header{position:relative;max-width:1200px;margin:0 auto;padding:24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;font-family:Unbounded,sans-serif;font-weight:700;font-size:18px}
+.brand img{width:44px;height:44px;border-radius:12px}
+nav{display:flex;flex-wrap:wrap;gap:24px;align-items:center;font-size:15px}
+nav a{color:#0D2A4A;text-decoration:none}
+nav .btn{font-size:15px;padding:12px 22px;box-shadow:none}
+/* тарифы */
+.tariff{background:#FFFFFF;border:1px solid #DCEEFC;border-radius:32px;padding:32px 28px;display:flex;flex-direction:column;gap:16px}
+.tariff.hit{border:2px solid #B8F03A;box-shadow:0 30px 60px rgba(140,200,40,0.2)}
+.tariff ul{margin:0;padding:0 0 0 20px;display:flex;flex-direction:column;gap:8px;color:#3D5876}
+.price{font-family:Unbounded,sans-serif;font-weight:700;font-size:clamp(34px,4vw,44px);line-height:1}
+.old{text-decoration:line-through;color:#7A90A8;font-weight:700}
+.faq-item{padding:20px 0;border-bottom:1px solid #E4F0FA}
+.faq-item h3{margin:0 0 8px;font-size:18px}
+@media (max-width:640px){nav a:not(.btn){display:none}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- ПЕРВЫЙ ЭКРАН -->
+<div style="position:relative;background:linear-gradient(165deg,#E3F2FF 0%,#F7FBFF 50%,#F1FCE0 100%)">
+<div class="orb" aria-hidden="true" style="top:-120px;right:-80px;width:460px;height:460px;background:radial-gradient(circle,rgba(184,240,58,0.45) 0%,rgba(184,240,58,0) 70%)"></div>
+<div class="orb" aria-hidden="true" style="bottom:-160px;left:-120px;width:520px;height:520px;background:radial-gradient(circle,rgba(63,169,245,0.30) 0%,rgba(63,169,245,0) 70%)"></div>
+
+<header>
+<div class="brand"><img src="logo.png" alt="Логотип Нейроштат 1.0">Рита Баторова</div>
+<nav>
+<a href="#program">Программа</a>
+<a href="#price">Тарифы</a>
+<a href="#faq">Вопросы</a>
+<a href="#price" class="btn">Хочу в Нейроштат</a>
+</nav>
+</header>
+
+<section style="max-width:1200px;margin:0 auto;padding:48px 24px 56px;display:flex;flex-direction:column;gap:28px">
+<div class="pill" style="align-self:flex-start;background:rgba(255,255,255,0.85);border:1px solid #CFE6FA">Предзапись до 12 декабря · старт 18 января</div>
+<h1>Собери себе <span class="mark">штат ИИ-сотрудников</span> в Claude</h1>
+<p class="muted" style="font-size:20px;max-width:640px">Они отвечают клиентам, делают контент и ведут учеников, пока ты работаешь с людьми. Без программирования, по шагам, даже если сейчас ты только «спрашиваешь что-нибудь» у нейросети.</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center">
+<a href="#price" class="btn">Выбрать тариф</a>
+<a href="https://t.me/Rita_batorova_ai_bot?start=site" class="btn btn-ghost">Личный разбор для твоей ниши</a>
+</div>
+</section>
+<img src="foto-1.webp" alt="Рита удивлённо смотрит в камеру" style="position:relative;width:100%;aspect-ratio:2000/600;object-fit:cover;display:block">
+</div>
+
+<!-- УЗНАЁШЬ СЕБЯ -->
+<section style="padding:80px 24px;background:linear-gradient(135deg,#D9F77F 0%,#B8F03A 100%)">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<h2>Узнаёшь себя?</h2>
+<p style="font-size:19px;font-weight:500;max-width:760px">Курс для экспертов со своими услугами: психологов, нутрициологов, коучей, мастеров, наставников.</p>
+</div>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+<div class="card" style="display:flex;gap:14px;align-items:flex-start;box-shadow:0 12px 30px rgba(90,140,20,0.18)"><div class="num" style="background:#1670C2;color:#FFFFFF">1</div><div><h3 style="font-size:17px;line-height:1.3">В сотый раз отвечаешь в директе</h3><p class="muted" style="font-size:15px;line-height:1.4">«Сколько стоит?» и «как записаться?» каждый день, одними и теми же словами.</p></div></div>
+<div class="card" style="display:flex;gap:14px;align-items:flex-start;box-shadow:0 12px 30px rgba(90,140,20,0.18)"><div class="num" style="background:#1670C2;color:#FFFFFF">2</div><div><h3 style="font-size:17px;line-height:1.3">Вручную ведёшь учеников</h3><p class="muted" style="font-size:15px;line-height:1.4">Добавляешь в канал, выдаёшь доступы и следишь, у кого закончился срок.</p></div></div>
+<div class="card" style="display:flex;gap:14px;align-items:flex-start;box-shadow:0 12px 30px rgba(90,140,20,0.18)"><div class="num" style="background:#1670C2;color:#FFFFFF">3</div><div><h3 style="font-size:17px;line-height:1.3">Контент съедает вечера</h3><p class="muted" style="font-size:15px;line-height:1.4">Сценарии, посты и монтаж, а на клиентов сил уже не остаётся.</p></div></div>
+<div class="card" style="display:flex;gap:14px;align-items:flex-start;box-shadow:0 12px 30px rgba(90,140,20,0.18)"><div class="num" style="background:#1670C2;color:#FFFFFF">4</div><div><h3 style="font-size:17px;line-height:1.3">Разработчик стоит дорого</h3><p class="muted" style="font-size:15px;line-height:1.4">Хочешь сайт, бота или ассистента, но цена как твой месячный доход.</p></div></div>
+<div class="card" style="display:flex;gap:14px;align-items:flex-start;box-shadow:0 12px 30px rgba(90,140,20,0.18)"><div class="num" style="background:#1670C2;color:#FFFFFF">5</div><div><h3 style="font-size:17px;line-height:1.3">Нейросети только «спрашиваешь»</h3><p class="muted" style="font-size:15px;line-height:1.4">А хочется поручать им работу целиком, как сотрудникам.</p></div></div>
+</div>
+<p style="font-size:19px;font-weight:700;max-width:760px">На курсе ты отдашь это ИИ-сотрудникам и оставишь себе то, за что тебе платят: работу с людьми.</p>
+</div>
+</section>
+
+<!-- ПРОГРАММА -->
+<section id="program" style="padding:80px 24px;background:linear-gradient(135deg,#2A9BEA 0%,#1670C2 100%)">
+<div class="orb" aria-hidden="true" style="top:-80px;right:6%;width:320px;height:320px;background:radial-gradient(circle,rgba(184,240,58,0.45) 0%,rgba(184,240,58,0) 70%)"></div>
+<div class="wrap" style="position:relative;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-wrap:wrap;gap:16px 24px;align-items:flex-end;justify-content:space-between">
+<div style="display:flex;flex-direction:column;gap:10px">
+<h2 style="color:#FFFFFF">Кого ты наймёшь в свой штат</h2>
+<p style="font-size:19px;font-weight:700;color:#FFFFFF">9 модулей, 37 уроков и бонус-урок. Почти в каждом модуле ты собираешь нового сотрудника, и он сразу выходит на работу.</p>
+</div>
+</div>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
+<div class="card" style="display:flex;flex-direction:column;gap:10px;box-shadow:0 12px 30px rgba(10,60,120,0.18)"><div class="num" style="background:#B8F03A;color:#0D2A4A">0</div><h3 style="font-size:17px">Старт с нуля</h3><p class="muted" style="font-size:15px;line-height:1.4">Claude настроен на компьютере и телефоне, ты понимаешь, чем агент отличается от чата.</p></div>
+<div class="card" style="display:flex;flex-direction:column;gap:10px;box-shadow:0 12px 30px rgba(10,60,120,0.18)"><div class="num" style="background:#B8F03A;color:#0D2A4A">1</div><h3 style="font-size:17px">Мозг</h3><p class="muted" style="font-size:15px;line-height:1.4">ИИ знает тебя, твоих клиентов и твой стиль. Не надо объяснять каждый раз заново.</p></div>
+<div class="card" style="display:flex;flex-direction:column;gap:10px;box-shadow:0 12px 30px rgba(10,60,120,0.18)"><div class="num" style="background:#B8F03A;color:#0D2A4A">2</div><h3 style="font-size:17px">Агент-маркетолог</h3><p class="muted" style="font-size:15px;line-height:1.4">Идеи, сценарии рилсов и посты твоим языком.</p></div>
+<div class="card" style="display:flex;flex-direction:column;gap:10px;box-shadow:0 12px 30px rgba(10,60,120,0.18)"><div class="num" style="background:#B8F03A;color:#0D2A4A">3</div><h3 style="font-size:17px">Агент-монтажёр</h3><p class="muted" style="font-size:15px;line-height:1.4">Рилсы с субтитрами и эффектами без монтажёра.</p></div>
+<div class="card" style="display:flex;flex-direction:column;gap:10px;box-shadow:0 12px 30px rgba(10,60,120,0.18)"><div class="num" style="background:#B8F03A;color:#0D2A4A">4</div><h3 style="font-size:17px">Агент-ассистент</h3><p class="muted" style="font-size:15px;line-height:1.4">Почта, документы, таблицы и рутина без твоего участия.</p></div>
+<div class="card" style="display:flex;flex-direction:column;gap:10px;box-shadow:0 12px 30px rgba(10,60,120,0.18)"><div class="num" style="background:#B8F03A;color:#0D2A4A">5</div><h3 style="font-size:17px">Агент-кодер</h3><p class="muted" style="font-size:15px;line-height:1.4">Свой сайт, инструмент для клиентов и дашборд денег.</p></div>
+<div class="card" style="display:flex;flex-direction:column;gap:10px;box-shadow:0 12px 30px rgba(10,60,120,0.18)"><div class="num" style="background:#B8F03A;color:#0D2A4A">6</div><h3 style="font-size:17px">Telegram-агенты</h3><p class="muted" style="font-size:15px;line-height:1.4">Бот для канала: доступы, ответы ученикам, сроки.</p></div>
+<div class="card" style="display:flex;flex-direction:column;gap:10px;box-shadow:0 12px 30px rgba(10,60,120,0.18)"><div class="num" style="background:#B8F03A;color:#0D2A4A">7</div><h3 style="font-size:17px">Агент-продавец</h3><p class="muted" style="font-size:15px;line-height:1.4">Автоответы и воронка в директе Instagram через ChatPlace.</p></div>
+<div class="card" style="display:flex;flex-direction:column;gap:10px;box-shadow:0 12px 30px rgba(10,60,120,0.18)"><div class="num" style="background:#B8F03A;color:#0D2A4A">8</div><h3 style="font-size:17px">Команда агентов и заработок</h3><p class="muted" style="font-size:15px;line-height:1.4">Сотрудники работают вместе, а ты узнаёшь, как продавать настройку агентов другим.</p></div>
+</div>
+</div>
+</section>
+
+<!-- РИТА -->
+<img src="foto-2.webp" alt="Рита смотрит в сторону" style="width:100%;aspect-ratio:2000/560;object-fit:cover;display:block">
+<section style="padding:56px 24px 96px">
+<div class="wrap" style="display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;flex-direction:column;gap:16px;max-width:760px">
+<h2>Привет, я Рита</h2>
+<p class="muted" style="font-size:18px">Три года я вела блог про декрет: танцевала в смешном халате и собрала 20 тысяч подписчиков. У меня два сына-погодка, без нянь и помощников, так что про «нет ни минуты» я знаю всё.</p>
+<p class="muted" style="font-size:18px">Сейчас у меня работают ИИ-сотрудники. Я не программист и всё это собрала сама, в Claude:</p>
+</div>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
+<div style="background:linear-gradient(150deg,#D6ECFF 0%,#EAF6FF 100%);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:8px"><h3 style="font-size:19px">Помощник в канале с ученицами</h3><p class="muted">После оплаты сам даёт доступ, отвечает на вопросы как мой ассистент и следит, у кого заканчивается срок.</p></div>
+<div style="background:linear-gradient(150deg,#E2F9B8 0%,#F4FDE3 100%);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:8px"><h3 style="font-size:19px">Автоответы в директе</h3><p class="muted">Человек пишет кодовое слово и сразу получает нужную ссылку.</p></div>
+<div style="background:linear-gradient(150deg,#D6ECFF 0%,#E2F9B8 100%);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:8px"><h3 style="font-size:19px">Сайты с оплатой</h3><p class="muted">Без Тильды и без разработчика. Этот сайт тоже.</p></div>
+<div style="background:linear-gradient(150deg,#E2F9B8 0%,#F4FDE3 100%);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:8px"><h3 style="font-size:19px">Монтаж видео в Claude</h3><p class="muted">Рилс, на который раньше уходил вечер, теперь собирается гораздо быстрее.</p></div>
+<div style="background:linear-gradient(150deg,#D6ECFF 0%,#EAF6FF 100%);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:8px"><h3 style="font-size:19px">Свои продукты</h3><p class="muted">Мини-курс «ИИ-продюсер» я сделала за неделю, и за первые 5 дней его купили 20 раз. Ещё собрала «Карусельную», инструмент для каруселей.</p></div>
+</div>
+<p style="font-size:18px;font-weight:700">В «Нейроштате» покажу, как собрать таких же сотрудников под твоё дело.</p>
+<a href="https://instagram.com/rita_batorova" style="font-weight:700;font-size:17px">@rita_batorova</a>
+</div>
+</section>
+
+<!-- ОТЗЫВЫ -->
+<section style="padding:80px 24px;background:linear-gradient(135deg,#F1FCE0 0%,#E3F2FF 100%)">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px;align-items:center">
+<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<div aria-hidden="true" class="uf" style="font-size:96px;line-height:0.6;color:#1670C2">“</div>
+<h2>Что пишут ученицы</h2>
+<p class="muted" style="font-size:17px">Это отзывы на мой мини-курс «ИИ-продюсер». «Нейроштат 1.0» стартует 18 января, и его уроки заранее проходят живые тестировщики.</p>
+</div>
+<div style="flex:999 1 520px;min-width:0;display:flex;flex-direction:column;align-items:center;gap:24px">
+<img src="otzyv-1.webp" alt="Сообщение: Рита, я так довольна ассистентом. Готовлю пост карусель с итогами месяца" style="width:100%;max-width:600px;height:auto;border-radius:28px;box-shadow:0 24px 50px rgba(30,110,180,0.18);display:block;background:#FFFFFF">
+<img src="otzyv-2.webp" alt="Сообщение: вчера создала всё по этому уроку, я в шоке, что такое бывает! Спасибо большое за доступность и за знания" loading="lazy" style="width:100%;max-width:600px;height:auto;border-radius:28px;box-shadow:0 24px 50px rgba(30,110,180,0.18);display:block;background:#FFFFFF">
+</div>
+</div>
+</section>
+
+<!-- КАК ПРОХОДИТ -->
+<section style="padding:96px 24px;background:#F2F9FF">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<h2>Как проходит обучение</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
+<div style="background:#FFFFFF;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:10px"><h3 style="font-size:20px">По шагам</h3><p class="muted">В текстах скриншот каждого нажатия, в ключевых уроках короткие видео: я показываю экран и комментирую.</p></div>
+<div style="background:#FFFFFF;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:10px"><h3 style="font-size:20px">На Windows и Mac</h3><p class="muted">Где есть разница, показаны оба варианта.</p></div>
+<div style="background:#FFFFFF;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:10px"><h3 style="font-size:20px">Результат после каждого модуля</h3><p class="muted">Не теория, а сотрудник, который уже работает у тебя.</p></div>
+<div style="background:#FFFFFF;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:10px"><h3 style="font-size:20px">Уроки проверяют до тебя</h3><p class="muted">Живые тестировщики проходят их заранее, и всё непонятное я переделываю.</p></div>
+<div style="background:#FFFFFF;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:10px"><h3 style="font-size:20px">ИИ-куратор</h3><p class="muted">Отвечает на вопросы по урокам в любое время.</p></div>
+<div style="background:#FFFFFF;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:10px"><h3 style="font-size:20px">Закрытый Telegram-канал</h3><p class="muted">Все уроки в одном месте. Доступ на 6 месяцев.</p></div>
+</div>
+</div>
+</section>
+
+<!-- ТАРИФЫ -->
+<section id="price" style="padding:0 0 96px;background:linear-gradient(180deg,#F2F9FF 0%,#FFFFFF 40%,#F1FCE0 100%)">
+<img src="foto-3.webp" alt="Рита хитро косится в сторону" style="width:100%;aspect-ratio:2000/560;object-fit:cover;display:block">
+<div class="wrap" style="padding:56px 24px 0;box-sizing:border-box;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center">
+<h2>Тарифы</h2>
+<p class="muted" style="font-size:18px;max-width:640px">Цены предзаписи действуют до 12 декабря включительно. С 13 декабря цена вырастет, а бонусы предзаписи исчезнут.</p>
+</div>
+
+<div style="background:linear-gradient(135deg,#0D2A4A 0%,#14467A 60%,#1670C2 100%);border-radius:32px;padding:32px;color:#FFFFFF;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><span class="pill" style="background:#B8F03A;color:#0D2A4A">Бонусы предзаписи</span><span style="font-weight:700">только до 12 декабря</span></div>
+<ul style="margin:0;padding:0 0 0 20px;display:flex;flex-direction:column;gap:8px;font-size:17px;color:#D6E8F8">
+<li><b style="color:#FFFFFF">Модуль 0 уже 25 декабря</b>, до общего старта: спокойно настроишь всё на праздниках</li>
+<li><b style="color:#FFFFFF">Мини-курс «ИИ-продюсер»</b> (стоит 990 ₽)</li>
+<li><b style="color:#FFFFFF">Инструмент «Карусельная»</b> (стоит 1 490 ₽)</li>
+</ul>
+</div>
+
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px">
+<div class="tariff">
+<div class="uf" style="font-size:22px">«Штат»</div>
+<ul><li>Все 9 модулей, 37 уроков и бонус-урок</li><li>ИИ-куратор</li><li>Доступ на 6 месяцев</li></ul>
+<div style="margin-top:auto;display:flex;flex-direction:column;gap:6px"><div class="price">9 990 ₽</div><div class="old">14 990 ₽</div></div>
+<a class="btn" href="https://tiny.payform.ru/30tjPc" rel="nofollow">Оплатить «Штат»</a>
+</div>
+<div class="tariff hit">
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between"><div class="uf" style="font-size:22px">«Штат + наставник»</div><span class="pill" style="background:#B8F03A;font-size:12px;padding:6px 12px">Рекомендую</span></div>
+<ul><li>Всё из «Штата»</li><li>6 групповых созвонов со мной: разбираем твоих агентов вместе</li></ul>
+<div style="margin-top:auto;display:flex;flex-direction:column;gap:6px"><div class="price">19 990 ₽</div><div class="old">27 990 ₽</div></div>
+<a class="btn" href="https://tiny.payform.ru/VfkEWW" rel="nofollow">Оплатить «Штат + наставник»</a>
+</div>
+<div class="tariff">
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between"><div class="uf" style="font-size:22px">«Личный HR»</div><span class="pill" style="background:#D6ECFF;font-size:12px;padding:6px 12px">10 мест</span></div>
+<ul><li>Всё из «Штат + наставник»</li><li>3 личных созвона: собираем штат под твоё дело</li></ul>
+<div style="margin-top:auto;display:flex;flex-direction:column;gap:6px"><div class="price">34 990 ₽</div><div class="old">49 990 ₽</div></div>
+<a class="btn" href="https://tiny.payform.ru/9N6Yoy" rel="nofollow">Оплатить «Личный HR»</a>
+</div>
+</div>
+
+<div style="background:#FFFFFF;border:1px solid #DCEEFC;border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:10px">
+<h3 style="font-size:20px">После оплаты</h3>
+<p class="muted">Открой моего бота <a href="https://t.me/Rita_batorova_ai_bot?start=oplata">@Rita_batorova_ai_bot</a> и пришли ему почту, которую указала при оплате. Он найдёт платёж и пришлёт личную ссылку в закрытый канал с уроками.</p>
+<p class="muted">Модуль 0 для предзаписи откроется 25 декабря, общий старт 18 января. Если оплата будет после 12 декабря, доступ откроется 18 января.</p>
+<p class="muted" style="font-size:14px">Оплата картой российского банка или через СБП. Нажимая кнопку оплаты, ты соглашаешься с <a href="oferta.html">офертой</a> и <a href="privacy.html">политикой обработки персональных данных</a>.</p>
+</div>
+</div>
+</section>
+
+<!-- ВОПРОСЫ -->
+<section id="faq" style="padding:96px 24px">
+<div style="max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
+<h2>Частые вопросы</h2>
+<div>
+<div class="faq-item"><h3>Я не программист, потяну?</h3><p class="muted">Да. Я тоже не программист. Код пишет Claude, а ты объясняешь словами, что нужно.</p></div>
+<div class="faq-item"><h3>Нужен ли компьютер?</h3><p class="muted">Да, Windows или Mac: на нём настраиваем агентов. Многое потом работает и с телефона.</p></div>
+<div class="faq-item"><h3>Нужна ли платная подписка Claude?</h3><p class="muted">Для части уроков понадобится, оплачиваешь её сама. Какую выбрать, расскажу в модуле 0.</p></div>
+<div class="faq-item"><h3>Доступен ли Claude в моей стране?</h3><p class="muted">Claude работает не во всех странах. Перед покупкой проверь свою страну в официальном списке: <a href="https://www.anthropic.com/supported-countries">anthropic.com/supported-countries</a>.</p></div>
+<div class="faq-item"><h3>Сколько действует доступ?</h3><p class="muted">6 месяцев с даты старта курса. Уроки лежат в закрытом Telegram-канале.</p></div>
+<div class="faq-item"><h3>А если у меня не получится?</h3><p class="muted">На вопросы отвечает ИИ-куратор, а на тарифах с наставником разбираем всё вместе на созвонах.</p></div>
+<div class="faq-item"><h3>Можно оплатить частями?</h3><p class="muted">Да, на странице оплаты есть рассрочка.</p></div>
+</div>
+</div>
+</section>
+
+<!-- ПОСЛЕДНИЙ ЭКРАН: РАЗБОР У АССИСТЕНТА -->
+<section style="padding:0 24px 96px">
+<div class="wrap" style="position:relative;overflow:hidden;background:linear-gradient(135deg,#0D2A4A 0%,#14467A 60%,#1670C2 100%);border-radius:40px;padding:clamp(32px,5vw,64px) clamp(24px,4vw,56px);color:#FFFFFF;display:flex;flex-direction:column;gap:22px">
+<div class="orb" aria-hidden="true" style="top:-120px;right:6%;width:380px;height:380px;background:radial-gradient(circle,rgba(184,240,58,0.35) 0%,rgba(184,240,58,0) 70%)"></div>
+<span class="pill" style="position:relative;align-self:flex-start;background:#B8F03A;color:#0D2A4A">Бесплатно · 2 минуты</span>
+<h2 style="position:relative;color:#FFFFFF;max-width:820px">Не знаешь, что отдать ИИ-сотрудникам в твоей нише?</h2>
+<p style="position:relative;font-size:19px;color:#D6E8F8;max-width:680px">Мой ИИ-ассистент задаст 5 коротких вопросов про твоё дело и сразу соберёт личный разбор: какую рутину можно передать агентам уже сейчас и какой тариф тебе подойдёт. Там же можно задать любой вопрос про курс.</p>
+<a href="https://t.me/Rita_batorova_ai_bot?start=site" class="btn" style="position:relative;align-self:flex-start;font-size:19px;padding:20px 40px">Получить разбор у ассистента</a>
+</div>
+</section>
+
+<footer style="padding:40px 24px;background:#F2F9FF;color:#3D5876;font-size:14px">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div>Баторова Маргарита Александровна, самозанятая · ИНН 032302002409</div>
+<div>Почта: margarita.manhaeva.92@mail.ru · Telegram <a href="https://t.me/varvarrita">@varvarrita</a></div>
+<div>Instagram — продукт компании Meta, признанной экстремистской и запрещённой в РФ.</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<a href="oferta.html">Публичная оферта</a>
+<a href="privacy.html">Политика обработки персональных данных</a>
+</div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
